@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Dia dos Namorados 💖</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #ff99cc, #66ccff);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+    h1 { font-size: 3em; text-shadow: 2px 2px #ff66aa; margin-top: 50px; }
+    p { font-size: 1.5em; margin: 20px; }
+    img { max-width: 200px; margin: 10px; border: 3px dotted #fff; }
+  </style>
+</head>
+<body>
+  <h1>Feliz Dia dos Namorados! 💖</h1>
+  <p>Esse site é todo seu! 😍</p>
+  <img src="gif1.gif" alt="Coração piscando">
+  <img src="foto1.png" alt="Nossa foto">
+  <p>Eu te amo até as estrelas e além! 🌟</p>
+</body>
+</html>
